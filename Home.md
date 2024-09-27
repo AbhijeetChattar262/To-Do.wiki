@@ -24,66 +24,96 @@ This is a ToDo App with a secure login system where users can register and log i
 
 ### Backend
 
- 1.  Navigate to the backend directory:
+1. Navigate to the backend directory:
+    ```bash
+    cd backend
+    ```
 
-```bash
-cd backend
-```
+2. Install required packages:
+    ```bash
+    npm install
+    ```
 
- 2.  Install required packages:
+3. Set up Prisma:
+    ```bash
+    npx prisma generate
+    ```
 
-```install
-npm install
-```
+5. Change the `prisma.config.ts` file and set the appropriate connection URL:
+    ```typescript
+    import dotenv from 'dotenv';
 
- 3.Set up Prisma:
-```prisma setup
-npx prisma init
-```
- 4.Update your Prisma schema in prisma/schema.prisma to reflect the MSSQL, MySQL, or PostgreSQL database you want to use.
+    dotenv.config();
 
-## Frontend
-Navigate to the frontend directory:
-```
-cd frontend
-```
+    const DATABASE_CONNECTION_URL = `sqlserver://${process.env.DB_HOST};database=${process.env.DB_NAME};user=${process.env.DB_USER};password=${process.env.DB_PASSWORD};encrypt=true;trustServerCertificate=true`;
 
-Install required packages:
-```
-npm install
-```
-# Usage
-## Running the Backend
-Ensure that your MSSQL, MySQL, or PostgreSQL server is running.
-Update your database connection settings in .env (Prisma will use this for database connection).
-Start the backend server using ts-node:
-bash
-Copy code
-npx prisma generate
-ts-node src/server.ts
-Running the Frontend
-Navigate to the frontend directory (if not already there):
+    export { DATABASE_CONNECTION_URL };
+    ```
 
-bash
-Copy code
-cd frontend
-Start the React application:
+### Frontend
 
-bash
-Copy code
-npm start
-Database Configuration
-To configure the database for MSSQL, MySQL, or PostgreSQL, modify the connection URL in your .env file as follows:
+1. Navigate to the frontend directory:
+    ```bash
+    cd frontend
+    ```
 
-env
-Copy code
-DATABASE_URL="mssql://username:password@localhost:1433/database_name"
+2. Install required packages:
+    ```bash
+    npm install
+    ```
+
+## Usage
+
+
+
+## Database Configuration
+
+To configure the database for MSSQL, MySQL, or PostgreSQL, modify the connection URL in your `.env` file as follows:
+
+```env
+# For MSSQL
+DATABASE_URL="sqlserver://DB_HOST;database=DB_NAME;user=DB_USER;DB_PASSWORD;encrypt=true;trustServerCertificate=true"
+
 # For MySQL
 # DATABASE_URL="mysql://username:password@localhost:3306/database_name"
+
 # For PostgreSQL
-# DATABASE_URL="postgresql://username:password@localhost:5432/database_name"
-Contributing
+# DATABASE_URL="postgresql://user_name:pass@DB_HOST/DB_NAME"
+```
+Example .env File
+Create a .env file in the root of your backend directory with the following content:
+```
+DB_HOST=your_host
+DB_NAME=your_database
+DB_USER=your_user
+DB_PASSWORD=your_password
+PORT=5000
+```
+# Running the Application
+### Running the Backend
+
+1. Ensure that your MSSQL server is running.
+2. Update your database connection settings in `prisma.config.ts`.
+3. Start the backend server:
+   ```bash
+   npm run dev
+   ```
+
+### Running the Frontend
+
+1. Navigate to the frontend directory (if not already there):
+   ```bash
+   cd frontend
+   ```
+2. Start the React application:
+   ```bash
+   npm run dev
+   ```
+
+## Contributing
+
 Contributions are welcome! Feel free to open an issue or submit a pull request.
 
-License
+## License
+
 This project is licensed under the MIT License.
