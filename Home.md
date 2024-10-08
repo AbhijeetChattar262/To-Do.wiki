@@ -53,13 +53,7 @@ This is a ToDo App with a secure login system where users can register and log i
     export { DATABASE_CONNECTION_URL };
     ```
 
-5. Configure AWS S3 in your `.env` file:
-    ```env
-    AWS_ACCESS_KEY_ID=your_aws_access_key_id
-    AWS_SECRET_ACCESS_KEY=your_aws_secret_access_key
-    AWS_REGION=your_aws_region
-    S3_BUCKET_NAME=your_s3_bucket_name
-    ```
+
 
 ### Frontend
 
@@ -114,6 +108,13 @@ PORT=5000
    ```bash
    cd frontend
    ```
+2.Configure AWS S3 in your env
+```bash
+VITE_AWS_ACCESS_KEY_ID=Aws access key
+VITE_AWS_SECRET_ACCESS_KEY=AWS secret  access key
+VITE_AWS_REGION=Region
+VITE_AWS_S3_BUCKET_NAME=Bucketname
+```
 2. Start the React application:
    ```bash
    npm run dev
