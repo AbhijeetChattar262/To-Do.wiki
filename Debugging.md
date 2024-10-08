@@ -82,7 +82,7 @@
 5. **Elements Tab**:
     - Inspect and modify the DOM and CSS.
 
-### Debugging JavaScript
+### Debugging Typescript
 1. **Set Breakpoints**:
     - Click on the line number in the Sources tab to set a breakpoint.
 2. **Step Through Code**:
