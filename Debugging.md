@@ -137,6 +137,30 @@
     - Check the request payload, headers, and responses.
 2. **Console Logs**:
     - Use `console.log` statements in your Express routes to log request and response details.
+## Using the `debugger` Keyword
+
+### How to Use the `debugger` Keyword
+
+1. **Insert `debugger` Statement**:
+    - Place the `debugger` keyword in your code where you want to pause execution.
+    ```javascript
+    function exampleFunction() {
+        let x = 10;
+        debugger; // Execution will pause here
+        x += 20;
+        return x;
+    }
+    ```
+
+2. **Run Your Code**:
+    - Start your application as usual.
+
+3. **Open Developer Tools**:
+    - If you are debugging in the browser, open Chrome DevTools (F12 or Ctrl+Shift+I).
+    - If you are debugging in VS Code, start the debugger as described in the [VS Code Debugger](#vs-code-debugger) section.
+
+4. **Execution Pauses**:
+    - When the code execution reaches the `debugger` statement, it will pause, allowing you to inspect variables, step through code, and analyze the current state.
 
 ## Conclusion
 Debugging is a critical part of the development process. By using the tools and techniques outlined in this guide, you can effectively debug both React and Express applications.
