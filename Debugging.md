@@ -44,7 +44,7 @@
 ### Setting Up Debugging for React
 1. **Start the React App**:
     ```bash
-    npm start
+    npm run dev
     ```
 2. **Configure `launch.json`**:
     - Open `.vscode/launch.json` (create if it doesn't exist).
