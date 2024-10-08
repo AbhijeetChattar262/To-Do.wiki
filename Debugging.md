@@ -95,7 +95,7 @@
 ### Installing React Developer Tools
 1. **Install Extension**:
     - Available as a browser extension for Chrome and Firefox.
-    - [Chrome Extension](https://chrome.google.com/webstore/detail/react-developer-tools)
+    - [Chrome Extension](https://chromewebstore.google.com/detail/react-developer-tools/)
     - [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/)
 2. **Inspect Components**:
     - Open React Developer Tools from the browser's Developer Tools.
