@@ -13,12 +13,15 @@ This is a ToDo App with a secure login system where users can register and log i
 - Typescript for type safety
 - **Prisma adapter** for database management
 - **Database compatibility** with **MSSQL**, **MySQL**, and **PostgreSQL**
+- **Notifications** for task reminders
+- **Image upload** for tasks using AWS S3
 
 ## Tech Stack
 
 - **Frontend:** React, React-Router, React-Bootstrap, sweetalert2
-- **Backend:** ts-node, Express, Typescript, Prisma, Bcrypt, JWT
+- **Backend:** ts-node, Express, Typescript, Prisma, Bcrypt, JWT, AWS SDK
 - **Database:** MSSQL (Primary), MySQL, PostgreSQL (compatible)
+- **Storage:** AWS S3 for image storage
 
 ## Installation
 
@@ -39,7 +42,7 @@ This is a ToDo App with a secure login system where users can register and log i
     npx prisma generate
     ```
 
-5. Change the `prisma.config.ts` file and set the appropriate connection URL:
+4. Change the `prisma.config.ts` file and set the appropriate connection URL:
     ```typescript
     import dotenv from 'dotenv';
 
@@ -48,6 +51,14 @@ This is a ToDo App with a secure login system where users can register and log i
     const DATABASE_CONNECTION_URL = `sqlserver://${process.env.DB_HOST};database=${process.env.DB_NAME};user=${process.env.DB_USER};password=${process.env.DB_PASSWORD};encrypt=true;trustServerCertificate=true`;
 
     export { DATABASE_CONNECTION_URL };
+    ```
+
+5. Configure AWS S3 in your `.env` file:
+    ```env
+    AWS_ACCESS_KEY_ID=your_aws_access_key_id
+    AWS_SECRET_ACCESS_KEY=your_aws_secret_access_key
+    AWS_REGION=your_aws_region
+    S3_BUCKET_NAME=your_s3_bucket_name
     ```
 
 ### Frontend
@@ -63,8 +74,6 @@ This is a ToDo App with a secure login system where users can register and log i
     ```
 
 ## Usage
-
-
 
 ## Database Configuration
 
