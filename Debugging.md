@@ -5,7 +5,7 @@
 2. [Browser Debugger](#browser-debugger)
 3. [React Dev Tools](#react-dev-tools)
 4. [How to Debug Express App in Browser](#how-to-debug-express-app-in-browser)
-5. [Using the `debugger` Keyword](#using-the-debugger-keyword)
+5. [Using the debugger Keyword](#using-the-debugger-keyword)
 
 ## VS Code Debugger
 
