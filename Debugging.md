@@ -8,7 +8,7 @@
 
 ## VS Code Debugger
 
-### Setting Up Debugging for Node.js/Express
+### Setting Up Debugging for Node/Express
 1. **Install Dependencies**:
     ```bash
     npm install ts-node typescript @types/node
