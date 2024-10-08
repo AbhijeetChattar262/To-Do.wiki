@@ -5,6 +5,7 @@
 2. [Browser Debugger](#browser-debugger)
 3. [React Dev Tools](#react-dev-tools)
 4. [How to Debug Express App in Browser](#how-to-debug-express-app-in-browser)
+5. [Using the `debugger` Keyword](#using-the-debugger-keyword)
 
 ## VS Code Debugger
 
@@ -137,6 +138,7 @@
     - Check the request payload, headers, and responses.
 2. **Console Logs**:
     - Use `console.log` statements in your Express routes to log request and response details.
+
 ## Using the `debugger` Keyword
 
 ### How to Use the `debugger` Keyword
