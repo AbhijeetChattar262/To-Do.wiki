@@ -9,7 +9,7 @@ This is a ToDo App with a secure login system where users can register and log i
 - User registration and login
 - Isolated todos for each user
 - Add, edit, delete, and mark tasks as completed
-- Responsive design using React-Bootstrap
+- Responsive design using Styled Components
 - Typescript for type safety
 - **Prisma adapter** for database management
 - **Database compatibility** with **MSSQL**, **MySQL**, and **PostgreSQL**
