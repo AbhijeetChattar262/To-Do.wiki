@@ -5,10 +5,8 @@
 **Presenter:** By Siddhesh Jadhav
 
 #### Explanation:
-- Introduce the presentation topic—State Management in React.
-- Briefly mention:
-  - React is a popular JavaScript library for building user interfaces.
-  - State Management is crucial in React applications to handle data that changes over time.
+-  topic—State Management in React.
+- State Management is crucial in React applications to handle data that changes over time.
 
 ---
 
